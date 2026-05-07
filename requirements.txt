@@ -1,0 +1,7 @@
+tensorflow>=2.10
+tensorflow-datasets
+numpy
+matplotlib
+opencv-python
+seaborn
+scikit-learn
